@@ -1,0 +1,10 @@
+*.sock
+*.sock.lock
+*.pid
+*.img
+*.log
+/result
+result-*
+/guest-in/
+/gcroots/
+/cache/

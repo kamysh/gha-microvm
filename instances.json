@@ -1,0 +1,8 @@
+[
+  {
+    "name": "runner",
+    "index": 0,
+    "repoShare": "/path/to/the/repo/under/test",
+    "inDir": "/path/to/this/checkout/guest-in/runner"
+  }
+]
